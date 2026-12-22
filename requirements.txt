@@ -1,0 +1,27 @@
+# Python 3.12 (recommended) or 3.11
+# Install from the repository root with python -m pip install -r requirements.txt
+
+# Notebook kernel and inline output in VS Code
+ipykernel>=6.29,<8
+ipython>=8.20,<10
+
+# Dataset download, progress bars and parallel processing
+gdown>=5.2,<8
+tqdm>=4.66,<5
+joblib>=1.4,<2
+
+# Images, numerical analysis and plots
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+matplotlib>=3.9,<3.11
+
+# PyIQA requires the headless build and facexlib pulls in the standard build.
+# Pin both to the same OpenCV release because they provide the same cv2 module.
+opencv-python-headless==4.13.0.92
+opencv-python==4.13.0.92
+
+# NIQE and BRISQUE image quality metrics
+torch==2.6.0
+torchvision==0.21.0
+pyiqa==0.1.14.1

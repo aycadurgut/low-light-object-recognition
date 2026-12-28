@@ -1,8 +1,0 @@
-
-# Local environment and datasets
-bbl_venv/
-data/raw/
-data/processed/
-.DS_Store
-__pycache__/
-.ipynb_checkpoints/

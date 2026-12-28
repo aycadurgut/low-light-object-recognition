@@ -1,0 +1,23 @@
+# Python 3.12
+
+# Data, plots and Excel files
+numpy>=2.0,<2.4
+pandas>=2.2,<3
+scipy>=1.14,<1.18
+matplotlib>=3.9,<3.11
+tqdm>=4.66,<5
+openpyxl==3.1.5
+
+# Image processing and quality metrics
+opencv-python-headless==4.13.0.92
+scikit-image==0.25.2
+pyiqa==0.1.14.1
+
+# DINOv2 and ResNet-50
+torch==2.6.0
+torchvision==0.21.0
+timm==1.0.32
+
+# SVM training and evaluation
+scikit-learn==1.10.0
+joblib>=1.4,<2

@@ -1,0 +1,23 @@
+{
+  "channel": "HSV_V",
+  "parameters": {
+    "CLAHE": {
+      "clip_limit": 6,
+      "grid": 4
+    },
+    "Gamma": {
+      "gamma": 0.3
+    },
+    "HE": {},
+    "MSR": {
+      "clip_pct": 0.5
+    }
+  },
+  "validation_images": 1791,
+  "MSR_sigmas": [
+    15,
+    80,
+    250
+  ],
+  "sample": false
+}

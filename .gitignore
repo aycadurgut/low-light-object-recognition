@@ -1,0 +1,81 @@
+# Raw ExDark files and local datasets
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/
+/data/interim/
+ExDark/
+ExDark_Annno/
+imageclasslist.txt
+*.zip
+*.rar
+*.7z
+*.indirme
+*.part
+
+# Full notebook runs, generated PNGs, metrics and cached candidate scores
+# Keep results/figures and results/tables available for selected report material.
+ExDark_sonuclar/
+
+# Python environments, build artifacts and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter checkpoints and local model caches
+.ipynb_checkpoints/
+.ipython/
+.jupyter/
+.cache/
+*.pth
+*.pt
+*.safetensors
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+.venvrc
+
+# Editors, macOS and temporary files
+.vscode/
+.idea/
+.DS_Store
+._*
+Thumbs.db
+*.swp
+*.log
+
+img_venv
+.venv
+venv
+__pycache__
+.ipynb_checkpoints
+.pytest_cache
+.mypy_cache
+.ruff_cache
+__MACOSX
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[jJ][fF][iI][fF]
+*.[pP][nN][gG]
+*.[bB][mM][pP]
+*.[gG][iI][fF]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[wW][eE][bB][pP]
+*.[hH][eE][iI][cC]
+*.[hH][eE][iI][fF]
+*.[aA][vV][iI][fF]
+*.[sS][vV][gG]
+*.[pP][yY][cC]
+*.[pP][yY][oO]
